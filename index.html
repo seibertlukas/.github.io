@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lukas Seibert, PhD student in Politics, University of Oxford</title>
+  <meta name="description" content="Lukas Seibert studies political elites and how transparency shapes their actions and our perceptions of them. PhD student in Politics at the University of Oxford.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://www.lukasseibert.com/">
+  <meta property="og:title" content="Lukas Seibert">
+  <meta property="og:description" content="PhD student in Politics, University of Oxford. Political elites, transparency and trust.">
+  <meta property="og:image" content="https://www.lukasseibert.com/photo.jpg">
+  <meta property="og:url" content="https://www.lukasseibert.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cg fill='%23e6007e'%3E%3Ccircle cx='6' cy='22' r='2.4'/%3E%3Ccircle cx='9' cy='14' r='2.4'/%3E%3Ccircle cx='16' cy='10.500' r='2.4'/%3E%3Ccircle cx='23' cy='14' r='2.4'/%3E%3Ccircle cx='26' cy='22' r='2.4'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/ibm-plex-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <!-- The bar is the midnight colour palette. It fills as you scroll. -->
+    <div class="scale" aria-hidden="true"><i id="scale-cover"></i></div>
+    <a class="home" href="#top">Lukas Seibert</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#papers">Papers</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="figure" aria-hidden="true"><canvas id="points"></canvas></div>
+
+  <main id="main">
+
+    <!-- ============ OPENING: TWO QUESTIONS ============ -->
+    <section id="top" data-figure="chamber">
+      <h1>Lukas Seibert</h1>
+      <p class="lead">I study political elites and how transparency shapes their actions and our perceptions of them.</p>
+      <p>Third-year PhD student in Politics at the University of Oxford, based at The Queen’s College.</p>
+
+      <div class="game">
+        <form id="q1">
+          <label for="share">How many of the UK’s 650 MPs had a paid second job in 2025?</label>
+          <input id="share" type="range" min="0" max="100" value="50" step="1">
+          <div class="row">
+            <output id="share-out" for="share">50%, or 325 MPs</output>
+            <button type="submit">Show the answer</button>
+          </div>
+        </form>
+
+        <div id="a1" class="answer" tabindex="-1" hidden>
+          <p><b class="fact">20%, or about 130 MPs.</b> <span id="a1-text"></span></p>
+          <p id="a1-rank"></p>
+          <p>Each point is one of the 984 people who answered this question in my UK survey. 95% of them guessed too high.</p>
+          <div class="row">
+            <button type="button" id="next">Next question</button>
+          </div>
+        </div>
+
+        <form id="q2" hidden>
+          <label for="income">How much does a typical MP with a second job earn on the side each month?</label>
+          <input id="income" type="range" min="0" max="400" value="200" step="1">
+          <div class="row">
+            <output id="income-out" for="income">£10,000 a month</output>
+            <button type="submit">Show the answer</button>
+          </div>
+        </form>
+
+        <div id="a2" class="answer" tabindex="-1" hidden>
+          <p><b class="fact">£575 a month.</b> <span id="a2-text"></span></p>
+          <p id="a2-rank"></p>
+          <p>That is the median for 2025. My survey asked for the average, and half of the 646 people who answered said £7,000 or more: twelve times as much.</p>
+          <div class="row"><a class="action" href="#research">Why the gap matters</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE GAP (the text adapts to the visitor's guess, see story() in script.js) ============ -->
+    <section id="research" data-figure="gap">
+      <h2 id="gap-title">The typical guess was 255% off</h2>
+      <p id="gap-text">Half of the people in my survey thought that 71% or more of British MPs had a second job. The real figure for 2025 is 20%.</p>
+      <p class="turn">This gap between perception and reality is what intrigues me.</p>
+    </section>
+
+    <!-- ============ THE QUESTION ============ -->
+    <section id="question" data-figure="bundestag">
+      <h2>Is transparency failing?</h2>
+      <p>Parliaments are more transparent than ever, yet the perception gap is still this big. In my dissertation, I look at both sides:</p>
+      <div class="side">
+        <h3>The public</h3>
+        <p>My paper <cite>Moonlighting in the Limelight</cite> asks how disclosing side jobs affects trust in politicians. <a href="files/moonlighting-in-the-limelight.pdf">Read the preliminary draft (PDF)</a></p>
+      </div>
+      <div class="side">
+        <h3>The politicians</h3>
+        <p>My <a href="#germany">job market paper</a>, <cite>Show Me the Money!</cite>, asks whether disclosure has any effect on politicians to begin with.</p>
+      </div>
+    </section>
+
+    <!-- ============ JOB MARKET PAPER ============ -->
+    <section id="germany" data-figure="germany">
+      <p class="kind">Job market paper</p>
+      <h2>Does transparency change politicians?</h2>
+      <p>Do they have fewer side jobs once they have to be more open about them? In <cite>Show Me the Money!</cite>, I follow the side jobs of German state MPs through a wave of transparency reforms.</p>
+      <p>Since 2007, 13 of the 16 states have made their MPs disclose what they earn on the side, at different times and to different degrees.</p>
+      <div class="years">
+        <label for="year">What German states make their MPs disclose</label>
+        <input id="year" type="range" min="2005" max="2025" value="2005" step="1">
+        <div class="row">
+          <output id="year-out" for="year">2005</output>
+          <button type="button" id="play" class="plain">Replay</button>
+        </div>
+        <ul class="key">
+          <li><i class="none"></i>No income: <b id="n-none">16</b></li>
+          <li><i class="brackets"></i>Income brackets: <b id="n-some">0</b></li>
+          <li><i class="full"></i>Full income: <b id="n-full">0</b></li>
+        </ul>
+      </div>
+      <p><a href="files/show-me-the-money.pdf">Read the draft paper (PDF)</a></p>
+    </section>
+
+    <!-- ============ PAPERS (data-paper links each entry to its emblem in the figure) ============ -->
+    <section id="papers" data-figure="papers">
+      <h2>Working papers</h2>
+      <article data-paper="0">
+        <h3><a href="files/show-me-the-money.pdf">Show Me the Money! Political Transparency and Legislative Moonlighting</a></h3>
+        <p class="kind">Job market paper</p>
+      </article>
+      <article data-paper="1">
+        <h3><a href="files/moonlighting-in-the-limelight.pdf">Moonlighting in the Limelight: Individual-Targeted Disclosure and Trust in Elected Representatives</a></h3>
+        <p class="kind">Submitted</p>
+      </article>
+      <article data-paper="2">
+        <h3>Influence or Insight? Legislators’ Side Jobs and Parliamentary Behaviour</h3>
+        <p class="kind">Working title, analysis in progress</p>
+      </article>
+      <article data-paper="3">
+        <h3>Introducing the GREED Dataset: German Representatives Extra Earnings and Disclosures</h3>
+        <p class="kind">Dataset paper</p>
+      </article>
+
+      <div class="published">
+        <h3>Published</h3>
+        <p><a href="https://doi.org/10.1080/13572334.2024.2420151">Home is where the money is?</a> <cite>The Journal of Legislative Studies</cite>, 2024. Based on my MSc dissertation.</p>
+        <p><a href="https://www.jrf.org.uk/public-attitudes/addressing-key-voters-economic-insecurity-is-vital-for-all-parties">Addressing key voters’ economic insecurity is vital for all parties</a>. Policy report with Jane Green, Geoffrey Evans, Zack Grant and Gaetano Inglese, Joseph Rowntree Foundation, 2025.</p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" data-figure="route">
+      <h2>About</h2>
+      <figure class="portrait">
+        <img src="photo.jpg" width="1000" height="1000" alt="Lukas Seibert in a blue jumper, leaning on a railing" loading="lazy">
+        <figcaption>Tom Weller Photography</figcaption>
+      </figure>
+      <p>I am a PhD student in the <a href="https://www.politics.ox.ac.uk">Department of Politics and International Relations</a> at Oxford, based at <a href="https://www.queens.ox.ac.uk">The Queen’s College</a>, and a research assistant at the <a href="https://politicscentre.nuffield.ox.ac.uk/nprc-people/lukas-seibert/">Nuffield Politics Research Centre</a>.</p>
+      <p>My dissertation, <cite>Essays on Legislators’ Second Jobs</cite>, is supervised by <a href="https://www.nuffield.ox.ac.uk/people/profiles/jane-green/">Jane Green</a>. I work with original observational data, survey experiments and elite interviews, and use computational methods, including large language models.</p>
+
+      <h3>Background</h3>
+      <dl>
+        <div><dt>Oxford</dt><dd>PhD in Politics, since 2024</dd></div>
+        <div><dt>Berlin</dt><dd>Junior consultant at a lobbying firm, 2023 to 2024</dd></div>
+        <div><dt>London</dt><dd>MSc in European and International Public Policy, LSE, 2023, top of the class</dd></div>
+        <div><dt>Heidelberg</dt><dd>BA in Political Science and Public Law, 2022. Research and teaching assistant at the <a href="https://www.uni-heidelberg.de/politikwissenschaften/institut_en.html">Institute of Political Science</a> and at <a href="https://www.zew.de/en/">ZEW</a> in nearby Mannheim</dd></div>
+      </dl>
+
+      <h3>Teaching</h3>
+      <p>At Oxford I give tutorials and lectures for <em>Politics of the EU</em>, <em>Politics in Europe</em> and <em>Comparative Government</em>.</p>
+
+      <p><a class="action" href="files/cv.pdf">Read my CV (PDF)</a></p>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" data-figure="at">
+      <h2>Contact</h2>
+      <p class="mail"><a href="mailto:lukas.seibert@politics.ox.ac.uk">lukas.seibert@<wbr>politics.ox.ac.uk</a></p>
+      <p>If you are applying for graduate or postgraduate studies, I am happy to offer advice within my capacity. As a first-generation academic, I am particularly committed to supporting underrepresented groups in accessing higher education. If you would like to reach out for this or any other reason, the best way to contact me is via <a href="mailto:lukas.seibert@politics.ox.ac.uk">email</a>.</p>
+      <ul class="profiles">
+        <li><a href="https://scholar.google.de/citations?hl=en&amp;user=hVmaDAUAAAAJ">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0003-3574-3376">ORCID</a></li>
+        <li><a href="https://bsky.app/profile/seibertlukas.bsky.social">Bluesky</a></li>
+        <li><a href="https://linkedin.com/in/seibert2000">LinkedIn</a></li>
+        <li><a href="https://www.politics.ox.ac.uk/person/lukas-seibert">Oxford profile</a></li>
+      </ul>
+      <address>Department of Politics and International Relations<br>Manor Road Building, Manor Road, Oxford OX1 3UQ</address>
+      <p class="foot">© 2026 Lukas Seibert<small>Concept, storytelling and creative direction by me. Design and technical implementation with Claude (Anthropic).</small></p>
+    </section>
+  </main>
+
+  <button class="motion" id="motion" type="button">Pause motion</button>
+  <script src="germany.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
